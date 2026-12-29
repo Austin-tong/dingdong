@@ -1,0 +1,25 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies & Build
+node_modules/
+dist/
+build/
+.turbo/
+coverage/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local runtime & sandbox data
+.sandbox/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.log
+tmp/
